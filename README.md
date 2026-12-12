@@ -1,8 +1,12 @@
-# q3rally-docker-image
+# Unofficial q3rally docker image
 
-Unofficial image of Q3Rally 0.8.5. The engine is GPL-2.0-or-later. The `baseq3r` data has no known free license and upstream treats it as non-commercial. This image downloads the official Linux archive at build time, on Fedora rawhide, with Fedora Mesa, ALSA, and sdl2-compat.
+Personal image for [q3rally](https://github.com/Q3Rally-Team/q3rally), published for that community. Written with help from [Grok](https://grok.com).
 
 The image is `ghcr.io/danrobi11/q3rally:latest`.
+
+The engine is GPL-2.0-or-later. The `baseq3r` data has no known free license and upstream treats it as non-commercial. This image downloads the official Linux archive at build time, on Fedora rawhide, with Fedora Mesa, ALSA, and sdl2-compat.
+
+Credit to [Q3Rally-Team/q3rally](https://github.com/Q3Rally-Team/q3rally).
 
 ## How to
 
