@@ -2,7 +2,7 @@
 
 Personal image for [q3rally](https://github.com/Q3Rally-Team/q3rally), published for that community. Written with help from [Grok](https://grok.com).
 
-This image downloads the official Linux archive at build time, on Fedora rawhide, with Fedora Mesa, ALSA, and sdl2-compat.
+This image downloads the latest official Linux archive at build time, on Fedora rawhide, with Fedora Mesa, ALSA, and sdl2-compat.
 
 Credit to [Q3Rally-Team/q3rally](https://github.com/Q3Rally-Team/q3rally).
 
