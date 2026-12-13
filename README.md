@@ -1,6 +1,6 @@
 # Unofficial q3rally docker image
 
-Personal image for [q3rally](https://github.com/Q3Rally-Team/q3rally), published for that community. Written with help from [Grok](https://grok.com).
+Personal image for [q3rally](https://www.q3rally.com/), published for that community. Written with help from [Grok](https://grok.com).
 
 This image downloads the latest official Linux archive at build time, on Fedora rawhide, with Fedora Mesa, ALSA, and sdl2-compat.
 
