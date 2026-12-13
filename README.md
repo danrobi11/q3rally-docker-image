@@ -2,8 +2,6 @@
 
 Personal image for [q3rally](https://github.com/Q3Rally-Team/q3rally), published for that community. Written with help from [Grok](https://grok.com).
 
-The image is `ghcr.io/danrobi11/q3rally:latest`.
-
 This image downloads the official Linux archive at build time, on Fedora rawhide, with Fedora Mesa, ALSA, and sdl2-compat.
 
 Credit to [Q3Rally-Team/q3rally](https://github.com/Q3Rally-Team/q3rally).
