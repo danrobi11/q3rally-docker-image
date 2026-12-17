@@ -26,7 +26,7 @@ jobs:
       - name: Build image
         run: |
           podman build \
-            -t ghcr.io/${{ github.repository_owner }}/q3rally:v0.9 \
+            -t ghcr.io/${{ github.repository_owner }}/q3rally:v0.9.1 \
             -f Containerfile \
             .
 
@@ -36,4 +36,4 @@ jobs:
 
       - name: Push image
         run: |
-          podman push ghcr.io/${{ github.repository_owner }}/q3rally:v0.9
+          podman push ghcr.io/${{ github.repository_owner }}/q3rally:v0.9.1
