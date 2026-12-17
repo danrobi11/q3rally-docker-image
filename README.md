@@ -15,7 +15,7 @@ mkdir -p "$HOME/q3rally-config"
 ```
 
 ```
-podman pull ghcr.io/danrobi11/q3rally:v0.9
+podman pull ghcr.io/danrobi11/q3rally:v0.9.1
 
 podman run -d --rm --name q3rally \
   --security-opt label=disable \
@@ -32,7 +32,7 @@ podman run -d --rm --name q3rally \
   -v /run/udev:/run/udev:ro \
   --device /dev/dri \
   --device /dev/snd \
-  ghcr.io/danrobi11/q3rally:v0.9
+  ghcr.io/danrobi11/q3rally:v0.9.1
 ```
 
 `HOME` is that mount, so settings stay on the host under `~/q3rally-config/.q3rally`. OpenAL uses the mounted `~/.asoundrc` through `/etc/asound.conf`. `/dev/input` and `/run/udev` are there so SDL can see a gamepad.
